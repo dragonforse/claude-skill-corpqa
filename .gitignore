@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.backup.*
+.corpqa/
+.DS_Store
+Thumbs.db
